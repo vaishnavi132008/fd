@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FOODORA – Every Bite Tells a Story!</title><link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="chatbot.css"></head>  
+<body><div id="splash"><div class="spin">🍕</div><h1>FOODORA</h1></div>
+<nav><a class="logo" href="#/home">🍴 FOODORA</a>
+<div class="links"><a href="#/home">Home</a><a href="#/explore">Explore</a><a href="#/restaurants">Restaurants</a><a href="#/offers">Offers</a><a href="#/fun">Fun Zone</a><a href="#/about">About Us</a><a href="#/contact">Contact</a><a href="#/admin">Admin</a></div>
+<select id="loc"><option>📍 Chennai</option><option>📍 Bengaluru</option><option>📍 Mumbai</option><option>📍 Delhi</option></select>
+<input id="gs" placeholder="🔍 Search food..." onkeydown="if(event.key=='Enter'){Q=this.value;go('explore')}">
+<button class="ic" onclick="dark()">🌓</button><a class="ic" href="#/cart">🛒<b id="cc">0</b></a>
+<a class="btn s" href="#/account">Login</a><a class="btn s alt" href="#/account">Sign Up</a></nav>
+<main id="app"></main><div id="toast"></div>
+<footer><b>🍴 FOODORA</b> – Every Bite Tells a Story!<div><a href="#/about">Facebook</a> · <a href="#/about">Instagram</a> · <a href="#/about">X</a> · <a href="#/about">YouTube</a></div><small>© 2026 FOODORA. Demo prototype – no real payments.</small></footer>
+<script src="script.js"></script>
+<script src="chatbot.js"></script></body></html>
